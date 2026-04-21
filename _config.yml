@@ -1,0 +1,34 @@
+title: Agencio
+email: hello@agencio.example
+description: >-
+  Agencio is a modern agency management platform that brings clients, projects,
+  time, and invoicing into a single workspace so your team can stop juggling
+  tools and start shipping work.
+baseurl: ""
+url: ""
+twitter_username: agencio
+github_username: agencio
+
+theme: minima
+minima:
+  skin: auto
+  social_links:
+    - { platform: github, user_url: "https://github.com/" }
+    - { platform: twitter, user_url: "https://twitter.com/" }
+
+header_pages:
+  - features.md
+  - pricing.md
+  - about.md
+  - contact.md
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .gitignore

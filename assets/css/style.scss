@@ -1,0 +1,28 @@
+---
+---
+
+@import "minima";
+
+// Light accent color tweak for a more modern, agency-y feel
+$brand-color: #4f46e5;
+
+.site-title,
+.site-title:visited {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.page-content h1,
+.page-content h2 {
+  letter-spacing: -0.015em;
+}
+
+blockquote {
+  border-left-color: #4f46e5;
+}
+
+a {
+  color: #4f46e5;
+  &:visited { color: #4338ca; }
+  &:hover { color: #3730a3; }
+}
