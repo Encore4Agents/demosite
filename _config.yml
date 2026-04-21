@@ -9,12 +9,7 @@ url: "https://encore4agents.github.io"
 twitter_username: agencio
 github_username: agencio
 
-theme: minima
-minima:
-  skin: auto
-  social_links:
-    - { platform: github, user_url: "https://github.com/" }
-    - { platform: twitter, user_url: "https://twitter.com/" }
+theme: jekyll-theme-cayman
 
 header_pages:
   - features.md

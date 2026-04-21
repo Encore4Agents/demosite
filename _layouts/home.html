@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{{ content }}
+
+{% if site.posts.size > 0 %}
+<hr>
+<h2 id="from-the-agencio-blog">From the Agencio blog</h2>
+<ul class="post-list">
+  {% for post in site.posts %}
+    <li>
+      <span class="post-date">{{ post.date | date: "%B %-d, %Y" }}</span>
+      <h3 class="post-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {% if post.excerpt %}<p class="post-excerpt">{{ post.excerpt | strip_html | truncatewords: 36 }}</p>{% endif %}
+    </li>
+  {% endfor %}
+</ul>
+{% endif %}

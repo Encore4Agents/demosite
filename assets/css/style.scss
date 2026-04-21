@@ -1,28 +1,128 @@
 ---
 ---
 
-@import "minima";
+@import "jekyll-theme-cayman";
 
-// Light accent color tweak for a more modern, agency-y feel
-$brand-color: #4f46e5;
+// Brand palette override — swap cayman's default blue/green gradient for
+// an indigo/violet that fits an agency product.
+$brand: #4f46e5;
+$brand-dark: #4338ca;
+$brand-darker: #3730a3;
+$brand-accent: #7c3aed;
 
-.site-title,
-.site-title:visited {
-  font-weight: 700;
+.page-header {
+  background-color: $brand;
+  background-image: linear-gradient(135deg, $brand-dark 0%, $brand-accent 100%);
+  padding: 4rem 1rem 3.5rem;
+}
+
+.project-name {
+  font-size: 2.4rem;
   letter-spacing: -0.02em;
+  a, a:visited {
+    color: #fff;
+    text-decoration: none;
+  }
 }
 
-.page-content h1,
-.page-content h2 {
-  letter-spacing: -0.015em;
+.project-tagline {
+  font-size: 1.2rem;
+  opacity: 0.92;
+  max-width: 46rem;
+  margin: 0.75rem auto 1.5rem;
 }
 
-blockquote {
-  border-left-color: #4f46e5;
+.site-nav {
+  margin-top: 0.5rem;
+  a {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.45rem 1rem;
+    margin: 0.25rem 0.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 999px;
+    font-size: 0.95rem;
+    transition: background 0.15s ease, border-color 0.15s ease;
+    &:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.85);
+    }
+    &.active {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: rgba(255, 255, 255, 0.85);
+    }
+  }
 }
 
-a {
-  color: #4f46e5;
-  &:visited { color: #4338ca; }
-  &:hover { color: #3730a3; }
+.main-content {
+  a, a:visited {
+    color: $brand;
+  }
+  a:hover {
+    color: $brand-darker;
+  }
+
+  h1, h2, h3 {
+    letter-spacing: -0.015em;
+  }
+
+  blockquote {
+    border-left: 4px solid $brand;
+    padding-left: 1rem;
+    color: #555;
+    font-style: italic;
+  }
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 2rem;
+
+  li {
+    padding: 1.25rem 0;
+    border-bottom: 1px solid #eee;
+    &:last-child { border-bottom: none; }
+  }
+
+  .post-date {
+    color: #666;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .post-title {
+    margin: 0.25rem 0 0.4rem;
+    font-size: 1.35rem;
+    a {
+      color: $brand-dark;
+      text-decoration: none;
+      &:hover { text-decoration: underline; }
+    }
+  }
+
+  .post-excerpt {
+    margin: 0;
+    color: #444;
+  }
+}
+
+.post {
+  .post-back {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+    font-size: 0.95rem;
+  }
+}
+
+.site-footer {
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+  color: #777;
+  font-size: 0.9rem;
+  text-align: center;
 }

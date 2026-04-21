@@ -1,10 +1,8 @@
 ---
 layout: home
 title: Run your agency on one platform
-list_title: From the Agencio blog
+description: Clients, projects, time, and invoicing in a single workspace — so your team can stop juggling tools and start shipping.
 ---
-
-# Run your agency on one platform
 
 **Agencio** pulls clients, projects, timesheets, retainers, and invoicing into
 a single workspace. No more stitching together six tools with brittle
