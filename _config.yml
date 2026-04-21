@@ -4,8 +4,8 @@ description: >-
   Agencio is a modern agency management platform that brings clients, projects,
   time, and invoicing into a single workspace so your team can stop juggling
   tools and start shipping work.
-baseurl: ""
-url: ""
+baseurl: "/demosite"
+url: "https://encore4agents.github.io"
 twitter_username: agencio
 github_username: agencio
 

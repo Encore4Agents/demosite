@@ -10,7 +10,7 @@ list_title: From the Agencio blog
 a single workspace. No more stitching together six tools with brittle
 spreadsheets in between.
 
-[See features](/features.html) · [View pricing](/pricing.html) · [Talk to sales](/contact.html)
+[See features]({{ "/features.html" | relative_url }}) · [View pricing]({{ "/pricing.html" | relative_url }}) · [Talk to sales]({{ "/contact.html" | relative_url }})
 
 ---
 
@@ -36,4 +36,4 @@ spreadsheets in between.
 
 ## Ready to see it?
 
-[Book a 20-minute walkthrough →](/contact.html)
+[Book a 20-minute walkthrough →]({{ "/contact.html" | relative_url }})

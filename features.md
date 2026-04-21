@@ -47,4 +47,4 @@ Everything an agency needs to run day-to-day — without a second tool for the
 Slack · Google Workspace · Microsoft 365 · Notion · Linear · Jira · Figma ·
 GitHub · Stripe · QuickBooks · Xero · HubSpot · Salesforce
 
-More coming — [request an integration](/contact.html).
+More coming — [request an integration]({{ "/contact.html" | relative_url }}).

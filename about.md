@@ -30,4 +30,4 @@ So in 2023, we built the tool we wished we'd had.
 We're a fully distributed team of 34 across 9 countries. We hire operators
 who have actually run agencies, not just built software for them.
 
-Want to join? [See open roles](/contact.html).
+Want to join? [See open roles]({{ "/contact.html" | relative_url }}).

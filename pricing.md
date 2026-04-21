@@ -40,7 +40,7 @@ For agencies with multiple offices, disciplines, and finance teams.
 ## Enterprise — let's talk
 
 For agencies over 200 seats or with custom compliance, data residency, or
-procurement needs. [Contact sales](/contact.html).
+procurement needs. [Contact sales]({{ "/contact.html" | relative_url }}).
 
 ---
 
